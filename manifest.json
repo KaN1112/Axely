@@ -1,0 +1,6 @@
+{
+  "format_version": 2,
+  "header": {"name":"Axely","description":"Sneak + axe to fell trees safely. Prototype by KaN.","uuid":"a81b1e36-0fb6-4f04-9117-e8a411d97cb0","version":[0,1,0],"min_engine_version":[1,21,90]},
+  "modules": [{"type":"data","uuid":"7a78bb3c-bbf0-4d13-909b-c6e39e79ce10","version":[0,1,0]},{"type":"script","language":"javascript","uuid":"4bb81887-a5a7-4cc2-a61c-e01cb22a429b","version":[0,1,0],"entry":"scripts/main.js"}],
+  "dependencies": [{"module_name":"@minecraft/server","version":"2.0.0"}]
+}
